@@ -1,0 +1,107 @@
+{
+  "id": "013-croissant",
+  "numero": 13,
+  "categorie": "Cuisine",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°13 · CUISINE",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "Le croissant n'est pas français",
+  "legende": "Le croissant, roi du petit-déj à la française… est en fait d'origine autrichienne 🥐🇦🇹 Team croissant ou pain au chocolat ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#cuisine",
+    "#croissant",
+    "#viennoiserie",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/",
+    "https://en.wikipedia.org/wiki/Croissant"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Le croissant, symbole du petit-déjeuner français… n'est pas né en France.",
+      "plans": [
+        {
+          "recherche": "croissant coffee breakfast"
+        },
+        {
+          "recherche": "paris cafe"
+        }
+      ]
+    },
+    {
+      "vo": "Son ancêtre, c'est le kipferl, une pâtisserie autrichienne en forme de croissant, connue depuis le Moyen Âge.",
+      "plans": [
+        {
+          "recherche": "crescent pastry"
+        },
+        {
+          "recherche": "vienna old town"
+        }
+      ],
+      "gros": {
+        "texte": "AUTRICHE",
+        "at": "autrichienne"
+      }
+    },
+    {
+      "vo": "Vers 1838, un Autrichien, August Zang, ouvre une boulangerie viennoise à Paris.",
+      "plans": [
+        {
+          "recherche": "old bakery paris"
+        },
+        {
+          "recherche": "paris street"
+        }
+      ],
+      "gros": {
+        "texte": "VERS 1838",
+        "at": "1838"
+      }
+    },
+    {
+      "vo": "Les Parisiens adorent. Les boulangers français l'adoptent, puis le réinventent en pâte feuilletée au beurre.",
+      "plans": [
+        {
+          "recherche": "croissant dough butter"
+        },
+        {
+          "recherche": "baker croissants"
+        }
+      ],
+      "gros": {
+        "texte": "PÂTE FEUILLETÉE",
+        "at": "feuilletée",
+        "taille": 84
+      }
+    },
+    {
+      "vo": "Et l'histoire du croissant inventé pour fêter une victoire sur les Ottomans ? Une légende, sans aucune preuve.",
+      "plans": [
+        {
+          "recherche": "vienna cathedral"
+        },
+        {
+          "recherche": "croissants basket"
+        }
+      ],
+      "gros": {
+        "texte": "LÉGENDE",
+        "at": "légende"
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "croissants bakery"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "014-wombat",
+  "numero": 14,
+  "categorie": "Animaux",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°14 · ANIMAUX",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "Le wombat fait des crottes en forme de cube",
+  "legende": "Le seul animal connu pour ses crottes… carrées 🟫 La nature est vraiment folle. Tu connaissais le wombat ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#animaux",
+    "#wombat",
+    "#australie",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://www.utas.edu.au/news/2019/9/16/923-kudos-for-cracking-cubed-poo-code/",
+    "https://qbios.gatech.edu/node/312"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Il existe un animal qui fait des crottes… en forme de cube.",
+      "plans": [
+        {
+          "recherche": "wombat"
+        },
+        {
+          "recherche": "wooden cubes"
+        }
+      ],
+      "gros": {
+        "texte": "EN CUBE",
+        "at": "cube"
+      }
+    },
+    {
+      "vo": "C'est le wombat, un petit marsupial d'Australie.",
+      "plans": [
+        {
+          "recherche": "wombat grass"
+        },
+        {
+          "recherche": "australia bush"
+        }
+      ]
+    },
+    {
+      "vo": "Pendant longtemps, personne ne comprenait comment c'était possible.",
+      "plans": [
+        {
+          "recherche": "scientist laboratory"
+        }
+      ]
+    },
+    {
+      "vo": "En 2019, des chercheurs ont trouvé : les cubes se forment dans son intestin, long d'environ dix mètres.",
+      "plans": [
+        {
+          "recherche": "wombat close up"
+        },
+        {
+          "recherche": "researcher microscope"
+        }
+      ],
+      "gros": {
+        "texte": "10 MÈTRES",
+        "at": "mètres"
+      }
+    },
+    {
+      "vo": "Certaines zones de la paroi sont rigides, d'autres souples : elles sculptent les faces et les angles. Une découverte récompensée par un prix Ig Nobel.",
+      "plans": [
+        {
+          "recherche": "wombat burrow"
+        },
+        {
+          "recherche": "trophy award"
+        }
+      ],
+      "gros": {
+        "texte": "IG NOBEL",
+        "at": "Ig"
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "wombat australia"
+        }
+      ]
+    }
+  ]
+}

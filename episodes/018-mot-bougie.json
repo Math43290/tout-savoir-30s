@@ -1,0 +1,108 @@
+{
+  "id": "018-mot-bougie",
+  "numero": 18,
+  "categorie": "Langue française",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°18 · LANGUE FRANÇAISE",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "Le mot bougie vient d'une ville d'Algérie",
+  "legende": "Chaque fois que tu allumes une bougie, tu prononces le nom d'une ville algérienne 🕯️ Tu connaissais l'histoire ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#languefrancaise",
+    "#etymologie",
+    "#algerie",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://www.britannica.com/place/Bejaia",
+    "https://en.wikipedia.org/wiki/B%C3%A9ja%C3%AFa"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Le mot bougie vient… d'une ville d'Algérie.",
+      "plans": [
+        {
+          "recherche": "candles burning"
+        },
+        {
+          "recherche": "lit candle dark"
+        }
+      ]
+    },
+    {
+      "vo": "Cette ville, c'est Béjaïa, sur la côte méditerranéenne. Au Moyen Âge, les Européens l'appelaient Bougie.",
+      "plans": [
+        {
+          "recherche": "bejaia algeria"
+        },
+        {
+          "recherche": "mediterranean coast port"
+        }
+      ],
+      "gros": {
+        "texte": "BÉJAÏA",
+        "at": "Béjaïa"
+      }
+    },
+    {
+      "vo": "Elle exportait énormément de cire d'abeille vers l'Europe… pour fabriquer des chandelles.",
+      "plans": [
+        {
+          "recherche": "beeswax honeycomb"
+        },
+        {
+          "recherche": "beeswax candles"
+        }
+      ],
+      "gros": {
+        "texte": "CIRE D'ABEILLE",
+        "at": "cire",
+        "taille": 90
+      }
+    },
+    {
+      "vo": "Peu à peu, le nom de la ville a désigné la cire, puis les chandelles elles-mêmes.",
+      "plans": [
+        {
+          "recherche": "candle making"
+        },
+        {
+          "recherche": "candles church"
+        }
+      ],
+      "gros": {
+        "texte": "DE LA VILLE AU MOT",
+        "at": "désigné",
+        "taille": 74
+      }
+    },
+    {
+      "vo": "La même ville a aussi donné le mot basane, un cuir de mouton.",
+      "plans": [
+        {
+          "recherche": "leather texture"
+        },
+        {
+          "recherche": "sheep field"
+        }
+      ],
+      "gros": {
+        "texte": "BASANE",
+        "at": "basane"
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "candle light"
+        }
+      ]
+    }
+  ]
+}

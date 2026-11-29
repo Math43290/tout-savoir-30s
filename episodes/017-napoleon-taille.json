@@ -1,0 +1,105 @@
+{
+  "id": "017-napoleon-taille",
+  "numero": 17,
+  "categorie": "Histoire",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°17 · HISTOIRE",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "Napoléon était petit : vrai ou faux ?",
+  "legende": "Napoléon, le petit caporal… vraiment petit ? 📏 La faute à une histoire de pouces et à un caricaturiste anglais. Vrai ou faux, tu aurais dit quoi ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#histoire",
+    "#napoleon",
+    "#vraioufaux",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon",
+    "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Vrai ou faux : Napoléon était tout petit ?",
+      "plans": [
+        {
+          "recherche": "napoleon statue"
+        },
+        {
+          "recherche": "napoleon painting"
+        }
+      ]
+    },
+    {
+      "vo": "Faux ! Il mesurait environ un mètre soixante-neuf.",
+      "plans": [
+        {
+          "recherche": "measuring tape"
+        }
+      ],
+      "gros": {
+        "texte": "1,69 M",
+        "at": "mètre"
+      }
+    },
+    {
+      "vo": "Alors d'où vient le mythe ? D'abord d'une histoire d'unités : en France, on le disait haut de cinq pieds deux pouces.",
+      "plans": [
+        {
+          "recherche": "old ruler measure"
+        },
+        {
+          "recherche": "antique map"
+        }
+      ],
+      "gros": {
+        "texte": "5 PIEDS 2 POUCES",
+        "at": "cinq",
+        "taille": 80
+      }
+    },
+    {
+      "vo": "Mais le pouce français était plus long que le pouce anglais. Pour un Anglais, ça sonnait minuscule.",
+      "plans": [
+        {
+          "recherche": "london big ben"
+        },
+        {
+          "recherche": "vintage ruler"
+        }
+      ],
+      "gros": {
+        "texte": "UNITÉS PIÉGÉES",
+        "at": "pouce",
+        "taille": 90
+      }
+    },
+    {
+      "vo": "Et le caricaturiste anglais James Gillray l'a surnommé Little Boney, un nabot colérique. L'image est restée.",
+      "plans": [
+        {
+          "recherche": "old newspaper cartoon"
+        },
+        {
+          "recherche": "quill ink"
+        }
+      ],
+      "gros": {
+        "texte": "LITTLE BONEY",
+        "at": "Little"
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "arc de triomphe paris"
+        }
+      ]
+    }
+  ]
+}

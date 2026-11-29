@@ -1,0 +1,113 @@
+{
+  "id": "016-phylloxera",
+  "numero": 16,
+  "categorie": "Vin",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°16 · VIN",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "Le vin du monde pousse sur des racines américaines",
+  "legende": "Ton verre de vin a sans doute des racines… américaines 🍷🇺🇸 Merci le phylloxéra. Tu le savais ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#vin",
+    "#phylloxera",
+    "#vigne",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://daily.jstor.org/the-great-grape-graft-that-saved-the-wine-industry",
+    "https://www.americanheritage.com/how-america-saved-europes-vineyards"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Presque tout le vin du monde pousse aujourd'hui… sur des racines américaines.",
+      "plans": [
+        {
+          "recherche": "vineyard rows"
+        },
+        {
+          "recherche": "grapevine roots"
+        }
+      ],
+      "gros": {
+        "texte": "RACINES AMÉRICAINES",
+        "at": "racines",
+        "taille": 80
+      }
+    },
+    {
+      "vo": "Au début des années 1860, un minuscule puceron venu d'Amérique débarque dans la vallée du Rhône : le phylloxéra.",
+      "plans": [
+        {
+          "recherche": "rhone valley vineyard"
+        },
+        {
+          "recherche": "aphid macro"
+        }
+      ],
+      "gros": {
+        "texte": "LE PHYLLOXÉRA",
+        "at": "phylloxéra",
+        "taille": 90
+      }
+    },
+    {
+      "vo": "Il dévore les racines. Du Midi à la Champagne, les vignes meurent.",
+      "plans": [
+        {
+          "recherche": "dead vines winter"
+        },
+        {
+          "recherche": "champagne vineyard"
+        }
+      ],
+      "gros": {
+        "texte": "RAVAGÉES",
+        "at": "meurent"
+      }
+    },
+    {
+      "vo": "La solution ? Greffer nos vignes sur des racines américaines, qui résistent à l'insecte.",
+      "plans": [
+        {
+          "recherche": "grafting vine"
+        },
+        {
+          "recherche": "young vine plant"
+        }
+      ],
+      "gros": {
+        "texte": "LA GREFFE",
+        "at": "Greffer"
+      }
+    },
+    {
+      "vo": "Dans les années 1880, des milliers de tonnes de vignes américaines arrivent à Bordeaux et Marseille.",
+      "plans": [
+        {
+          "recherche": "old harbor ships"
+        },
+        {
+          "recherche": "bordeaux harbor"
+        }
+      ],
+      "gros": {
+        "texte": "DES MILLIERS DE TONNES",
+        "at": "milliers",
+        "taille": 74
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "red wine glass vineyard"
+        }
+      ]
+    }
+  ]
+}

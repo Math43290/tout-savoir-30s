@@ -1,0 +1,103 @@
+{
+  "id": "012-frontiere-bresil",
+  "numero": 12,
+  "categorie": "Géographie",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°12 · GÉOGRAPHIE",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "La plus longue frontière de la France est avec le Brésil",
+  "legende": "La plus longue frontière de la France ? Pas avec l'Espagne… avec le Brésil 🇫🇷🇧🇷 Tu le savais ?",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#geographie",
+    "#guyane",
+    "#bresil",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Brazil%E2%80%93France_border",
+    "https://flytrippers.com/fr/avec-quel-pays-la-france-partage-sa-plus-longue-frontiere/"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "La plus longue frontière de la France, ce n'est pas avec l'Espagne. C'est avec le Brésil.",
+      "plans": [
+        {
+          "recherche": "world map france"
+        },
+        {
+          "recherche": "brazil flag"
+        }
+      ]
+    },
+    {
+      "vo": "Oui, le Brésil. Grâce à la Guyane, un territoire français en Amérique du Sud.",
+      "plans": [
+        {
+          "recherche": "french guiana river"
+        },
+        {
+          "recherche": "amazon rainforest aerial"
+        }
+      ],
+      "gros": {
+        "texte": "LE BRÉSIL",
+        "at": "Brésil"
+      }
+    },
+    {
+      "vo": "Cette frontière mesure sept cent trente kilomètres, à travers la forêt amazonienne.",
+      "plans": [
+        {
+          "recherche": "amazon rainforest river"
+        },
+        {
+          "recherche": "jungle canopy"
+        }
+      ],
+      "gros": {
+        "texte": "730 KM",
+        "at": "sept"
+      }
+    },
+    {
+      "vo": "Celle avec l'Espagne ? Six cent vingt-trois kilomètres seulement.",
+      "plans": [
+        {
+          "recherche": "pyrenees mountains"
+        }
+      ],
+      "gros": {
+        "texte": "623 KM",
+        "at": "Six"
+      }
+    },
+    {
+      "vo": "Une partie suit le fleuve Oyapock, et un seul pont relie les deux pays.",
+      "plans": [
+        {
+          "recherche": "tropical river boat"
+        },
+        {
+          "recherche": "bridge over river jungle"
+        }
+      ],
+      "gros": {
+        "texte": "UN SEUL PONT",
+        "at": "seul"
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "tropical river sunset"
+        }
+      ]
+    }
+  ]
+}

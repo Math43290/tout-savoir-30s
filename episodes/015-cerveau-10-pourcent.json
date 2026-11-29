@@ -1,0 +1,101 @@
+{
+  "id": "015-cerveau-10-pourcent",
+  "numero": 15,
+  "categorie": "Corps humain",
+  "style": "dynamique",
+  "calme": true,
+  "accroche": "N°15 · CORPS HUMAIN",
+  "vitesse": 1.0,
+  "expressivite": 0.3,
+  "volume_musique": 0.14,
+  "titre": "On n'utilise que 10 % de notre cerveau : vrai ou faux ?",
+  "legende": "Vrai ou faux : on n'utilise que 10 % de notre cerveau ? 🧠 Dis-moi en commentaire si tu y croyais !",
+  "hashtags": [
+    "#toutsavoiren30s",
+    "#corpshumain",
+    "#cerveau",
+    "#vraioufaux",
+    "#lesaviezvous"
+  ],
+  "sources": [
+    "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+    "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/"
+  ],
+  "statut": "à faire",
+  "scenes": [
+    {
+      "vo": "Vrai ou faux : on n'utilise que dix pour cent de notre cerveau ?",
+      "plans": [
+        {
+          "recherche": "human brain model"
+        },
+        {
+          "recherche": "thinking person"
+        }
+      ],
+      "gros": {
+        "texte": "10 %",
+        "at": "dix"
+      }
+    },
+    {
+      "vo": "Faux. Et c'est même complètement faux.",
+      "plans": [
+        {
+          "recherche": "brain scan"
+        }
+      ],
+      "gros": {
+        "texte": "FAUX",
+        "at": "Faux"
+      }
+    },
+    {
+      "vo": "L'imagerie cérébrale montre qu'au cours d'une journée, pratiquement toutes les zones du cerveau s'activent.",
+      "plans": [
+        {
+          "recherche": "mri scan hospital"
+        },
+        {
+          "recherche": "brain scan monitor"
+        }
+      ]
+    },
+    {
+      "vo": "Même quand tu dors, ton cerveau reste très actif.",
+      "plans": [
+        {
+          "recherche": "sleeping person bed"
+        }
+      ],
+      "gros": {
+        "texte": "MÊME LA NUIT",
+        "at": "dors"
+      }
+    },
+    {
+      "vo": "Il ne pèse qu'environ deux pour cent de ton corps… mais consomme vingt pour cent de ton énergie. Pas mal, pour un organe qui se tournerait les pouces !",
+      "plans": [
+        {
+          "recherche": "runner energy"
+        },
+        {
+          "recherche": "healthy food plate"
+        }
+      ],
+      "gros": {
+        "texte": "20 % DE L'ÉNERGIE",
+        "at": "vingt",
+        "taille": 84
+      }
+    },
+    {
+      "vo": "Abonne-toi : un fait fou chaque jour.",
+      "plans": [
+        {
+          "recherche": "brain neurons"
+        }
+      ]
+    }
+  ]
+}
