@@ -21,16 +21,18 @@
     "https://daily.jstor.org/the-great-grape-graft-that-saved-the-wine-industry",
     "https://www.americanheritage.com/how-america-saved-europes-vineyards"
   ],
-  "statut": "à refaire",
+  "statut": "à valider",
   "scenes": [
     {
       "vo": "Presque tout le vin du monde pousse aujourd'hui… sur des racines américaines.",
       "plans": [
         {
-          "recherche": "vineyard rows"
+          "recherche": "vineyard rows",
+          "fichier": "images/016-phylloxera/scene01_1.jpg"
         },
         {
-          "recherche": "grapevine roots"
+          "recherche": "grapevine roots",
+          "fichier": "images/016-phylloxera/scene01_2.jpg"
         }
       ],
       "gros": {
@@ -43,10 +45,12 @@
       "vo": "Au début des années 1860, un minuscule puceron venu d'Amérique débarque dans la vallée du Rhône : le phylloxéra.",
       "plans": [
         {
-          "recherche": "rhone valley vineyard"
+          "recherche": "rhone valley vineyard",
+          "fichier": "images/016-phylloxera/scene02_1.jpg"
         },
         {
-          "recherche": "aphid macro"
+          "recherche": "aphid macro",
+          "fichier": "images/016-phylloxera/scene02_2.jpg"
         }
       ],
       "gros": {
@@ -59,10 +63,12 @@
       "vo": "Il dévore les racines. Du Midi à la Champagne, les vignes meurent.",
       "plans": [
         {
-          "recherche": "dead vines winter"
+          "recherche": "dead vines winter",
+          "fichier": "images/016-phylloxera/scene03_1.jpg"
         },
         {
-          "recherche": "champagne vineyard"
+          "recherche": "champagne vineyard",
+          "fichier": "images/016-phylloxera/scene03_2.jpg"
         }
       ],
       "gros": {
@@ -74,10 +80,12 @@
       "vo": "La solution ? Greffer nos vignes sur des racines américaines, qui résistent à l'insecte.",
       "plans": [
         {
-          "recherche": "grafting vine"
+          "recherche": "grafting vine",
+          "fichier": "images/016-phylloxera/scene04_1.jpg"
         },
         {
-          "recherche": "young vine plant"
+          "recherche": "young vine plant",
+          "fichier": "images/016-phylloxera/scene04_2.jpg"
         }
       ],
       "gros": {
@@ -89,10 +97,12 @@
       "vo": "Dans les années 1880, des milliers de tonnes de vignes américaines arrivent à Bordeaux et Marseille.",
       "plans": [
         {
-          "recherche": "old harbor ships"
+          "recherche": "old harbor ships",
+          "fichier": "images/016-phylloxera/scene05_1.jpg"
         },
         {
-          "recherche": "bordeaux harbor"
+          "recherche": "bordeaux harbor",
+          "fichier": "images/016-phylloxera/scene05_2.jpg"
         }
       ],
       "gros": {
@@ -105,9 +115,11 @@
       "vo": "Abonne-toi : un fait fou chaque jour.",
       "plans": [
         {
-          "recherche": "red wine glass vineyard"
+          "recherche": "red wine glass vineyard",
+          "fichier": "images/016-phylloxera/scene06_1.jpg"
         }
       ]
     }
-  ]
+  ],
+  "video_url": "https://math43290.github.io/tout-savoir-30s/016-phylloxera.mp4"
 }
