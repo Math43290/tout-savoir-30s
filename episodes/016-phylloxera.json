@@ -21,7 +21,7 @@
     "https://daily.jstor.org/the-great-grape-graft-that-saved-the-wine-industry",
     "https://www.americanheritage.com/how-america-saved-europes-vineyards"
   ],
-  "statut": "à valider",
+  "statut": "publié",
   "scenes": [
     {
       "vo": "Presque tout le vin du monde pousse aujourd'hui… sur des racines américaines.",
@@ -121,5 +121,6 @@
       ]
     }
   ],
-  "video_url": "https://math43290.github.io/tout-savoir-30s/016-phylloxera.mp4"
+  "video_url": "https://math43290.github.io/tout-savoir-30s/016-phylloxera.mp4",
+  "programme_le": "2026-11-30T13:58:10.000Z"
 }
